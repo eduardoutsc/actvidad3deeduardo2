@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #111;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+/* Estilo de la sección de contenido */
+.content {
+    text-align: center;
+    padding: 40px;
+    background-color: #333;
+    border-radius: 10px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.4);
+    opacity: 0;
+    animation: fadeIn 2s ease-out forwards;
+}
+
+/* Animación para el título y el contenido */
+h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    animation: fadeInText 1.5s ease-out 0.5s forwards; /* Animación para el texto */
+}
+
+p {
+    font-size: 1.2rem;
+    animation: fadeInText 1.5s ease-out 1s forwards;
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInText {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
